@@ -1,0 +1,170 @@
+// =============================================
+// YoonuWork - Menu Principal Styles
+// =============================================
+
+.menu-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100%;
+  background-color: #f4f6fb;
+  box-sizing: border-box;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 9999;
+  overflow-y: auto;
+}
+
+// --- Header ---
+.menu-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  background-color: #1b2b6b;
+  padding: 14px 20px;
+  box-sizing: border-box;
+
+  .menu-header-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .menu-logo-icon {
+    width: 36px;
+    height: 36px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .menu-app-name {
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+  }
+
+  .menu-header-icons {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+  }
+
+  .menu-notif-icon,
+  .menu-burger-icon {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+  }
+}
+
+// --- Titre ---
+.menu-titre-wrapper {
+  padding: 28px 20px 16px;
+
+  .menu-titre {
+    color: #1b2b6b;
+    font-size: 22px;
+    font-weight: 700;
+    margin: 0;
+    line-height: 1.3;
+  }
+}
+
+// --- Cartes ---
+.menu-cartes {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 0 20px;
+  flex: 1;
+}
+
+.menu-carte {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border-radius: 14px;
+  padding: 18px 16px;
+  cursor: pointer;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+
+  &:hover {
+    opacity: 0.92;
+    transform: scale(0.99);
+  }
+
+  &:active {
+    transform: scale(0.97);
+  }
+
+  .menu-carte-icone {
+    width: 52px;
+    height: 52px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .menu-carte-texte {
+    flex: 1;
+
+    .menu-carte-titre {
+      color: white;
+      font-size: 15px;
+      font-weight: 700;
+      margin: 0 0 4px;
+    }
+
+    .menu-carte-description {
+      color: rgba(255, 255, 255, 0.8);
+      font-size: 12px;
+      margin: 0;
+      line-height: 1.4;
+    }
+  }
+}
+
+// --- Navbar ---
+.menu-navbar {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+  background: #1b2b6b;
+  padding: 12px 0;
+  margin-top: auto;
+  position: sticky;
+  bottom: 0;
+
+  .menu-nav-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: rgba(255, 255, 255, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 20px;
+    border-radius: 8px;
+    transition: color 0.2s ease;
+
+    &.active {
+      color: white;
+    }
+
+    &:hover {
+      color: white;
+    }
+  }
+}

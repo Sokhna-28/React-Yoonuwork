@@ -1,0 +1,148 @@
+// =============================================
+// YoonuWork - Inscription Styles
+// =============================================
+
+.inscription-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  width: 100%;
+  background-color: #ffffff;
+  box-sizing: border-box;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 9999;
+  overflow-y: auto;
+}
+
+// --- Header ---
+.inscription-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  background-color: #1b2b6b;
+  padding: 16px 32px;
+  box-sizing: border-box;
+  flex-shrink: 0;
+
+  .inscription-logo-icon {
+    width: 40px;
+    height: 40px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .inscription-app-name {
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+  }
+}
+
+// --- Formulaire ---
+.inscription-form {
+  width: 100%;
+  max-width: 480px;
+  padding: 28px 24px 40px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.inscription-titre {
+  color: #1b2b6b;
+  font-size: 18px;
+  font-weight: 700;
+  text-align: center;
+  margin: 0 0 8px 0;
+  letter-spacing: 1px;
+}
+
+// --- Champ ---
+.inscription-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  flex: 1;
+
+  label {
+    color: #1b2b6b;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+  }
+
+  input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1.5px solid #d0d5e8;
+    border-radius: 8px;
+    font-size: 13px;
+    color: #333;
+    background: #f9fafc;
+    box-sizing: border-box;
+    transition: border-color 0.2s ease;
+    outline: none;
+
+    &::placeholder {
+      color: #aaa;
+    }
+
+    &:focus {
+      border-color: #1b2b6b;
+      background: #fff;
+    }
+  }
+}
+
+// --- Ligne double ---
+.inscription-row {
+  display: flex;
+  gap: 12px;
+  width: 100%;
+}
+
+// --- Bouton ---
+.inscription-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  transition: all 0.2s ease;
+  margin-top: 8px;
+
+  &.disabled {
+    background-color: #c8cdd8;
+    color: #ffffff;
+    cursor: not-allowed;
+  }
+
+  &.active {
+    background-color: #1b2b6b;
+    color: white;
+
+    &:hover {
+      background-color: #142057;
+    }
+
+    &:active {
+      transform: scale(0.98);
+    }
+  }
+}

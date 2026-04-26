@@ -1,0 +1,224 @@
+// =============================================
+// YoonuWork - Missions & Offres Styles
+// =============================================
+
+.missions-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100%;
+  background-color: #f4f6fb;
+  box-sizing: border-box;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 9999;
+  overflow-y: auto;
+}
+
+// --- Header ---
+.missions-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  background-color: #1b2b6b;
+  padding: 14px 20px;
+  box-sizing: border-box;
+
+  .missions-header-left {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .missions-logo-icon {
+    width: 36px;
+    height: 36px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .missions-app-name {
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+  }
+
+  .missions-header-icon {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+  }
+}
+
+// --- Onglets ---
+.missions-onglets {
+  display: flex;
+  width: 100%;
+  background: white;
+  border-bottom: 1.5px solid #e0e4ef;
+
+  .missions-onglet {
+    flex: 1;
+    padding: 12px;
+    background: none;
+    border: none;
+    font-size: 14px;
+    font-weight: 600;
+    color: #aaa;
+    cursor: pointer;
+    border-bottom: 3px solid transparent;
+    transition: all 0.2s ease;
+
+    &.active {
+      color: #1b2b6b;
+      border-bottom: 3px solid #1b2b6b;
+    }
+
+    &:hover {
+      color: #1b2b6b;
+    }
+  }
+}
+
+// --- Recherche ---
+.missions-recherche {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: white;
+  border: 1.5px solid #e0e4ef;
+  border-radius: 10px;
+  padding: 10px 14px;
+  margin: 16px 16px 8px;
+
+  input {
+    border: none;
+    outline: none;
+    font-size: 13px;
+    color: #333;
+    width: 100%;
+    background: transparent;
+
+    &::placeholder {
+      color: #aaa;
+    }
+  }
+}
+
+// --- Liste ---
+.missions-liste {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 8px 16px;
+  flex: 1;
+}
+
+// --- Carte ---
+.missions-carte {
+  background: white;
+  border-radius: 12px;
+  padding: 14px 16px;
+  border: 1px solid #e8ecf4;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  .missions-carte-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    .missions-carte-titre {
+      color: #1b2b6b;
+      font-size: 15px;
+      font-weight: 700;
+      margin: 0;
+    }
+
+    .missions-carte-distance {
+      color: #888;
+      font-size: 11px;
+      white-space: nowrap;
+    }
+  }
+
+  .missions-carte-infos {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+
+    .missions-carte-info {
+      color: #555;
+      font-size: 12px;
+
+      strong {
+        color: #333;
+        font-weight: 600;
+      }
+    }
+  }
+
+  .missions-carte-btn {
+    align-self: flex-end;
+    padding: 7px 20px;
+    background-color: #1b2b6b;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+
+    &:hover {
+      background-color: #142057;
+    }
+
+    &:active {
+      transform: scale(0.97);
+    }
+  }
+}
+
+// --- Navbar ---
+.missions-navbar {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+  background: #1b2b6b;
+  padding: 12px 0;
+  margin-top: auto;
+  position: sticky;
+  bottom: 0;
+
+  .missions-nav-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: rgba(255, 255, 255, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px 20px;
+    border-radius: 8px;
+    transition: color 0.2s ease;
+
+    &.active {
+      color: white;
+    }
+
+    &:hover {
+      color: white;
+    }
+  }
+}

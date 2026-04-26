@@ -1,0 +1,150 @@
+// =============================================
+// YoonuWork - Onboarding Styles (partagé)
+// =============================================
+
+.onboarding-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 100vh;
+  width: 100%;
+  background-color: #ffffff;
+  padding: 0 0 48px 0;
+  box-sizing: border-box;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 9999;
+}
+
+// --- Header ---
+.onboarding-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  background-color: #1b2b6b;
+  padding: 16px 32px;
+  box-sizing: border-box;
+
+  .onboarding-logo-icon {
+    width: 40px;
+    height: 40px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .onboarding-app-name {
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+  }
+}
+
+// --- Contenu ---
+.onboarding-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+  padding: 0 32px;
+  flex: 1;
+  justify-content: center;
+}
+
+// --- Icone ---
+.onboarding-icone-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.onboarding-icone-cercle {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: #fff8ee;
+  border: 3px solid #fdecc8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+// --- Texte ---
+.onboarding-texte {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  text-align: center;
+
+  .onboarding-titre {
+    color: #1b2b6b;
+    font-size: 22px;
+    font-weight: 700;
+    margin: 0;
+    line-height: 1.3;
+  }
+
+  .onboarding-description {
+    color: #666;
+    font-size: 14px;
+    margin: 0;
+    line-height: 1.6;
+    max-width: 280px;
+  }
+}
+
+// --- Pagination ---
+.onboarding-pagination {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+
+  .onboarding-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #d0d5e8;
+    transition: background 0.2s ease;
+
+    &.active {
+      background: #1b2b6b;
+      width: 24px;
+      border-radius: 5px;
+    }
+  }
+}
+
+// --- Bouton ---
+.onboarding-btn {
+  width: calc(100% - 64px);
+  max-width: 400px;
+  padding: 14px;
+  background-color: #1b2b6b;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  transition: all 0.2s ease;
+
+  &:hover {
+    background-color: #142057;
+  }
+
+  &:active {
+    transform: scale(0.98);
+  }
+}

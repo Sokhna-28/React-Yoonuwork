@@ -1,0 +1,259 @@
+// =============================================
+// YoonuWork - Me Former Styles
+// =============================================
+
+.former-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100%;
+  background: #f4f6fb;
+  box-sizing: border-box;
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  z-index: 9999;
+  overflow-y: auto;
+}
+
+// --- Header ---
+.former-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  background: #1b2b6b;
+  padding: 14px 20px;
+  box-sizing: border-box;
+  flex-shrink: 0;
+
+  .former-logo-icon {
+    width: 38px;
+    height: 38px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .former-app-name {
+    color: white;
+    font-size: 20px;
+    font-weight: 700;
+    flex: 1;
+    text-align: center;
+  }
+
+  .former-header-icons {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    cursor: pointer;
+  }
+}
+
+// --- Corps ---
+.former-body {
+  display: flex;
+  flex-direction: column;
+  padding: 16px 16px 100px;
+  gap: 14px;
+}
+
+// --- Breadcrumb ---
+.former-breadcrumb {
+  font-size: 12px;
+  color: #888;
+  margin: 0;
+}
+
+// --- Titre ---
+.former-titre {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1b2b6b;
+  margin: 0;
+}
+
+// --- Filtres ---
+.former-filtres {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+
+  .former-filtres-label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #333;
+  }
+
+  .former-filtre {
+    padding: 5px 14px;
+    border-radius: 20px;
+    border: none;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    background: #e0e4ef;
+    color: #555;
+    transition: all 0.2s ease;
+
+    &.active {
+      background: #1b2b6b;
+      color: white;
+    }
+
+    &:hover {
+      background: #1b2b6b;
+      color: white;
+    }
+  }
+}
+
+// --- Liste ---
+.former-liste {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+// --- Carte ---
+.former-carte {
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid #e8ecf4;
+
+  .former-carte-top {
+    padding: 16px;
+
+    .former-carte-titre {
+      color: white;
+      font-size: 15px;
+      font-weight: 700;
+      margin: 0 0 4px;
+    }
+
+    .former-carte-desc {
+      color: rgba(255,255,255,0.85);
+      font-size: 12px;
+      margin: 0;
+    }
+  }
+
+  .former-carte-bottom {
+    padding: 12px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: white;
+
+    .former-carte-meta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+
+      .former-meta-tag {
+        padding: 4px 12px;
+        background: #f0f0f0;
+        border-radius: 20px;
+        font-size: 12px;
+        font-weight: 600;
+        color: #555;
+      }
+    }
+
+    .former-carte-actions {
+      display: flex;
+      gap: 10px;
+
+      .former-btn-commencer {
+        padding: 8px 20px;
+        background: #1b2b6b;
+        color: white;
+        border: none;
+        border-radius: 20px;
+        font-size: 13px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background 0.2s ease;
+
+        &:hover { background: #142057; }
+      }
+
+      .former-btn-details {
+        padding: 8px 20px;
+        background: white;
+        color: #1b2b6b;
+        border: 2px solid #1b2b6b;
+        border-radius: 20px;
+        font-size: 13px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.2s ease;
+
+        &:hover {
+          background: #1b2b6b;
+          color: white;
+        }
+      }
+    }
+  }
+}
+
+// --- Etoiles ---
+.etoiles {
+  display: flex;
+  gap: 2px;
+  align-items: center;
+}
+
+// --- Notification ---
+.former-notif {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: white;
+  border-top: 1px solid #e0e4ef;
+  padding: 10px 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  z-index: 99999;
+  box-shadow: 0 -2px 10px rgba(0,0,0,0.08);
+
+  .former-notif-texte {
+    flex: 1;
+
+    .former-notif-titre {
+      font-size: 12px;
+      font-weight: 700;
+      color: #1b2b6b;
+      margin: 0 0 2px;
+    }
+
+    .former-notif-sous {
+      font-size: 11px;
+      color: #888;
+      margin: 0;
+    }
+  }
+
+  .former-notif-btn {
+    padding: 7px 14px;
+    background: #1b2b6b;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background 0.2s ease;
+
+    &:hover { background: #142057; }
+  }
+}

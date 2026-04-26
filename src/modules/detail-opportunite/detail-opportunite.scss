@@ -1,0 +1,226 @@
+// =============================================
+// YoonuWork - Detail Opportunite Styles
+// =============================================
+
+.detail-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100%;
+  background-color: #ffffff;
+  box-sizing: border-box;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 9999;
+  overflow-y: auto;
+}
+
+// --- Header ---
+.detail-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  background-color: #1b2b6b;
+  padding: 16px 20px;
+  box-sizing: border-box;
+
+  .detail-logo-icon {
+    width: 40px;
+    height: 40px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .detail-app-name {
+    color: white;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+  }
+}
+
+// --- Body ---
+.detail-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px 20px 40px;
+  gap: 18px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+// --- Badge ---
+.detail-badge-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.detail-badge {
+  background-color: #1b2b6b;
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+  padding: 10px 40px;
+  border-radius: 30px;
+  letter-spacing: 0.5px;
+}
+
+// --- Titre ---
+.detail-titre {
+  color: #1b2b6b;
+  font-size: 17px;
+  font-weight: 700;
+  margin: 0;
+  text-align: center;
+}
+
+// --- Infos ---
+.detail-infos {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+
+  .detail-info-ligne {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    color: #333;
+
+    .detail-info-icone {
+      font-size: 18px;
+      width: 28px;
+      text-align: center;
+    }
+
+    strong {
+      font-weight: 700;
+      color: #1b2b6b;
+    }
+  }
+}
+
+// --- Section ---
+.detail-section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  .detail-section-titre {
+    color: #1b2b6b;
+    font-size: 15px;
+    font-weight: 700;
+    margin: 0;
+  }
+}
+
+// --- Description ---
+.detail-description {
+  background: #f0f0f0;
+  border-radius: 10px;
+  padding: 14px 16px;
+
+  p {
+    color: #444;
+    font-size: 13px;
+    margin: 0;
+    line-height: 1.6;
+  }
+}
+
+// --- Compétences ---
+.detail-competences {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+
+  .detail-competence {
+    padding: 8px 22px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    background: #f0f0f0;
+    color: #333;
+    border: 2px solid transparent;
+
+    &.active {
+      background: #4CAF50;
+      color: white;
+    }
+  }
+}
+
+// --- Bouton ---
+.detail-btn-postuler {
+  width: 100%;
+  max-width: 200px;
+  padding: 13px;
+  background-color: #F5A623;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-top: 8px;
+
+  &:hover {
+    background-color: #e09520;
+  }
+
+  &:active {
+    transform: scale(0.97);
+  }
+}
+
+// --- Lien detail ---
+.detail-lien {
+  color: #888;
+  font-size: 12px;
+  margin: 0;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+// --- Overlay coche ---
+.detail-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: fadeIn 0.3s ease;
+
+  .detail-overlay-coche {
+    animation: popIn 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes popIn {
+  from { transform: scale(0.3); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}

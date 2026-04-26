@@ -1,0 +1,446 @@
+// =============================================
+// YoonuWork - Ameliorer Profil & Video Styles
+// =============================================
+
+// --- Header partagé ---
+.profil-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  background: #1b2b6b;
+  padding: 14px 20px;
+  box-sizing: border-box;
+  flex-shrink: 0;
+
+  .profil-logo-icon {
+    width: 38px;
+    height: 38px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .profil-app-name {
+    color: white;
+    font-size: 20px;
+    font-weight: 700;
+    flex: 1;
+    text-align: center;
+  }
+}
+
+// =============================================
+// PAGE AMELIORER PROFIL
+// =============================================
+
+.profil-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100%;
+  background: #f4f6fb;
+  box-sizing: border-box;
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  z-index: 9999;
+  overflow-y: auto;
+}
+
+.profil-body {
+  display: flex;
+  flex-direction: column;
+  padding: 18px 16px 48px;
+  gap: 16px;
+}
+
+.profil-titre {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1b2b6b;
+  margin: 0;
+  text-align: center;
+}
+
+.profil-breadcrumb {
+  font-size: 12px;
+  color: #888;
+  margin: 0;
+}
+
+// --- Diagnostic ---
+.profil-diagnostic {
+  background: white;
+  border-radius: 14px;
+  padding: 16px;
+  border: 1px solid #e8ecf4;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  .profil-diag-titre {
+    font-size: 15px;
+    font-weight: 700;
+    color: #1b2b6b;
+    margin: 0;
+    text-align: center;
+  }
+
+  .profil-diag-indice {
+    font-size: 13px;
+    color: #333;
+    margin: 0;
+    text-align: center;
+
+    strong { color: #1b2b6b; }
+  }
+}
+
+.profil-barre {
+  width: 100%;
+  height: 8px;
+  background: #e0e4ef;
+  border-radius: 4px;
+  overflow: hidden;
+
+  .profil-barre-remplie {
+    height: 100%;
+    background: #1b2b6b;
+    border-radius: 4px;
+    transition: width 0.5s ease;
+  }
+}
+
+.profil-points {
+  display: flex;
+  gap: 12px;
+
+  .profil-points-col {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+
+    .profil-points-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: #333;
+      margin: 0 0 4px;
+    }
+
+    .profil-point {
+      font-size: 11px;
+      margin: 0;
+      line-height: 1.4;
+
+      &.fort { color: #4CAF50; }
+      &.faible { color: #e74c3c; }
+    }
+  }
+}
+
+// --- Section titre ---
+.profil-section-titre {
+  font-size: 15px;
+  font-weight: 700;
+  color: #1b2b6b;
+  margin: 0;
+}
+
+// --- Action carte ---
+.profil-action {
+  background: white;
+  border-radius: 12px;
+  padding: 14px;
+  border: 1px solid #e8ecf4;
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+
+  .profil-action-num {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: #F5A623;
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  .profil-action-contenu {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+
+    .profil-action-titre {
+      font-size: 14px;
+      font-weight: 700;
+      color: #1b2b6b;
+      margin: 0;
+    }
+
+    .profil-action-desc {
+      font-size: 12px;
+      color: #555;
+      margin: 0;
+      line-height: 1.4;
+    }
+
+    .profil-action-meta {
+      font-size: 11px;
+      color: #1b2b6b;
+      font-weight: 600;
+      margin: 0;
+    }
+  }
+}
+
+.profil-btn-action {
+  align-self: flex-start;
+  margin-top: 6px;
+  padding: 8px 24px;
+  background: #1b2b6b;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+
+  &:hover { background: #142057; }
+}
+
+// --- Card jaune ---
+.profil-card-jaune {
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid #e8ecf4;
+
+  .profil-card-jaune-header {
+    background: #F5A623;
+    padding: 12px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    .profil-card-jaune-titre {
+      color: white;
+      font-size: 16px;
+      font-weight: 700;
+    }
+  }
+
+  .profil-card-jaune-body {
+    padding: 14px 16px;
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+  }
+
+  .profil-card-coaching-body {
+    padding: 14px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .profil-card-jaune-texte {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .profil-card-jaune-desc {
+    font-size: 14px;
+    font-weight: 700;
+    color: #1b2b6b;
+    margin: 0;
+    line-height: 1.4;
+    text-align: center;
+  }
+
+  .profil-card-jaune-meta {
+    font-size: 12px;
+    color: #1b2b6b;
+    font-weight: 600;
+    margin: 0;
+    text-align: center;
+  }
+}
+
+.profil-btn-dark {
+  padding: 9px 24px;
+  background: #1b2b6b;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  align-self: center;
+  margin-top: 6px;
+  transition: background 0.2s ease;
+
+  &:hover { background: #142057; }
+}
+
+// =============================================
+// PAGE FORMATION VIDEO
+// =============================================
+
+.video-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100%;
+  background: #ffffff;
+  box-sizing: border-box;
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  z-index: 9999;
+  overflow-y: auto;
+}
+
+.video-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px 20px 48px;
+  gap: 14px;
+}
+
+.video-badge {
+  background: #1b2b6b;
+  color: white;
+  font-size: 16px;
+  font-weight: 800;
+  padding: 8px 40px;
+  border-radius: 8px;
+  letter-spacing: 2px;
+}
+
+.video-module-titre {
+  font-size: 20px;
+  font-weight: 700;
+  color: #1b2b6b;
+  margin: 0;
+  text-align: center;
+}
+
+.video-progression-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+  align-self: flex-start;
+}
+
+.video-barre {
+  width: 100%;
+  height: 8px;
+  background: #e0e4ef;
+  border-radius: 4px;
+  overflow: hidden;
+
+  .video-barre-remplie {
+    height: 100%;
+    background: #1b2b6b;
+    border-radius: 4px;
+  }
+}
+
+.video-lecon-titre {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1b2b6b;
+  margin: 0;
+  align-self: flex-start;
+}
+
+.video-player {
+  width: 100%;
+  height: 180px;
+  background: #2c2c2c;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+
+  &:hover { opacity: 0.9; }
+
+  .video-play-btn {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.15);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+.video-nav {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin-top: 8px;
+
+  .video-btn-precedent {
+    padding: 10px 20px;
+    background: #e8ecf4;
+    color: #1b2b6b;
+    border: none;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+
+    &:hover { background: #d0d5e8; }
+  }
+
+  .video-btn-suivant {
+    padding: 10px 20px;
+    background: #1b2b6b;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+
+    &:hover { background: #142057; }
+  }
+}
+
+.video-btn-accueil {
+  width: 100%;
+  max-width: 280px;
+  padding: 13px;
+  background: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease;
+  margin-top: 8px;
+
+  &:hover { background: #3d9140; }
+}

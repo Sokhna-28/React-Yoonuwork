@@ -1,0 +1,109 @@
+// =============================================
+// YoonuWork - Splash Screen Styles
+// =============================================
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #1b2b6b !important;
+}
+
+.splash-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 100vh;
+  width: 100%;
+  background-color: #1b2b6b;
+  padding: 48px 32px;
+  box-sizing: border-box;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 9999;
+}
+
+// --- Header ---
+.splash-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  justify-content: center;
+
+  .splash-logo-icon {
+    width: 40px;
+    height: 40px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .splash-app-name {
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+  }
+}
+
+// --- Illustration ---
+.splash-illustration {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+
+  .splash-circle {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    border: 3px solid rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.07);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .splash-tagline {
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 13px;
+    text-align: center;
+    margin: 0;
+    letter-spacing: 0.3px;
+  }
+}
+
+// --- Bouton ---
+.splash-btn {
+  width: 100%;
+  max-width: 320px;
+  padding: 14px;
+  background-color: #f5a623;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  transition: background-color 0.2s ease;
+
+  &:hover {
+    background-color: #e0951a;
+  }
+
+  &:active {
+    transform: scale(0.98);
+  }
+}

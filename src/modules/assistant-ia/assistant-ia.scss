@@ -1,0 +1,418 @@
+// =============================================
+// YoonuWork - Assistant IA & Chat Styles
+// =============================================
+
+// --- Shared Header ---
+.ia-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  background-color: #1b2b6b;
+  padding: 16px 20px;
+  box-sizing: border-box;
+  flex-shrink: 0;
+
+  .ia-logo-icon {
+    width: 40px;
+    height: 40px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .ia-app-name {
+    color: white;
+    font-size: 20px;
+    font-weight: 700;
+  }
+}
+
+// =============================================
+// PAGE ACCUEIL IA
+// =============================================
+
+.ia-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100%;
+  background: #ffffff;
+  box-sizing: border-box;
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  z-index: 9999;
+  overflow-y: auto;
+}
+
+.ia-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px 18px 40px;
+  gap: 18px;
+}
+
+// --- Bloc assistant ---
+.ia-assistant-bloc {
+  width: 100%;
+  background: #f4f6fb;
+  border-radius: 14px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  .ia-assistant-top {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .ia-badge-ai {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: #1b2b6b;
+    border: 3px solid #F5A623;
+    color: white;
+    font-size: 16px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .ia-assistant-info {
+    display: flex;
+    flex-direction: column;
+
+    .ia-assistant-nom {
+      font-size: 16px;
+      font-weight: 700;
+      color: #1b2b6b;
+    }
+
+    .ia-assistant-sous {
+      font-size: 12px;
+      color: #888;
+    }
+  }
+
+  .ia-question {
+    font-size: 15px;
+    font-weight: 700;
+    color: #1b2b6b;
+    margin: 0;
+  }
+
+  .ia-liste {
+    padding-left: 18px;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+    li {
+      font-size: 13px;
+      color: #333;
+      list-style-type: disc;
+
+      &::marker {
+        color: #1b2b6b;
+      }
+    }
+  }
+
+  .ia-sous-texte {
+    font-size: 11px;
+    color: #888;
+    margin: 0;
+    line-height: 1.5;
+  }
+}
+
+// --- Services ---
+.ia-services {
+  display: flex;
+  gap: 12px;
+  width: 100%;
+
+  .ia-service-carte {
+    flex: 1;
+    background: #f4f6fb;
+    border-radius: 12px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    border: 1px solid #e0e4ef;
+
+    .ia-service-titre {
+      font-size: 13px;
+      font-weight: 700;
+      color: #1b2b6b;
+      margin: 0;
+    }
+
+    .ia-service-desc {
+      font-size: 11px;
+      color: #666;
+      margin: 0;
+      line-height: 1.4;
+    }
+  }
+}
+
+// --- Mascotte ---
+.ia-mascotte {
+  display: flex;
+  justify-content: center;
+
+  .ia-mascotte-cercle {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: #f4f6fb;
+    border: 2px solid #e0e4ef;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+// --- Langue ---
+.ia-langue {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+
+  .ia-langue-label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #333;
+    margin: 0;
+  }
+
+  .ia-langue-options {
+    display: flex;
+    background: #f4f6fb;
+    border-radius: 25px;
+    padding: 4px;
+    border: 1px solid #e0e4ef;
+    gap: 4px;
+
+    .ia-langue-option {
+      padding: 7px 24px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      color: #888;
+      transition: all 0.2s ease;
+
+      &.active {
+        background: white;
+        color: #F5A623;
+        box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+      }
+    }
+  }
+}
+
+// --- Bienvenue ---
+.ia-bienvenue {
+  font-size: 15px;
+  font-weight: 700;
+  color: #1b2b6b;
+  text-align: center;
+  margin: 0;
+  line-height: 1.5;
+}
+
+// --- Bouton ---
+.ia-btn {
+  width: 100%;
+  max-width: 320px;
+  padding: 14px;
+  background: #1b2b6b;
+  color: #F5A623;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+
+  &:hover { background: #142057; }
+  &:active { transform: scale(0.98); }
+}
+
+// =============================================
+// PAGE CHAT IA
+// =============================================
+
+.chat-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100%;
+  background: #f4f6fb;
+  box-sizing: border-box;
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  z-index: 9999;
+}
+
+.chat-messages {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.chat-message-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-width: 80%;
+
+  &.bot { align-self: flex-start; align-items: flex-start; }
+  &.user { align-self: flex-end; align-items: flex-end; }
+
+  .chat-avatar {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    .chat-avatar-nom {
+      font-size: 11px;
+      font-weight: 600;
+      color: #1b2b6b;
+    }
+  }
+}
+
+.chat-bulle {
+  padding: 11px 14px;
+  border-radius: 14px;
+  font-size: 13px;
+  line-height: 1.5;
+
+  &.bot {
+    background: #4CAF50;
+    color: white;
+    border-bottom-left-radius: 4px;
+  }
+
+  &.user {
+    background: #e8ecf4;
+    color: #333;
+    border-bottom-right-radius: 4px;
+  }
+}
+
+// --- Barre saisie ---
+.chat-input-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: white;
+  padding: 10px 12px;
+  border-top: 1px solid #e0e4ef;
+
+  input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 13px;
+    color: #333;
+    background: transparent;
+
+    &::placeholder { color: #aaa; }
+  }
+
+  .chat-input-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    padding: 4px;
+  }
+
+  .chat-input-send {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: #F5A623;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    transition: background 0.2s ease;
+
+    &:hover { background: #e09520; }
+  }
+}
+
+// --- Suggestions ---
+.chat-suggestions {
+  display: flex;
+  gap: 8px;
+  padding: 8px 14px;
+  overflow-x: auto;
+  background: white;
+  border-top: 1px solid #e0e4ef;
+
+  .chat-suggestion-btn {
+    padding: 6px 16px;
+    background: #eef1fb;
+    color: #1b2b6b;
+    border: 1px solid #1b2b6b;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all 0.2s ease;
+
+    &:hover {
+      background: #1b2b6b;
+      color: white;
+    }
+  }
+}
+
+// --- Loading dots ---
+.chat-loading {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  padding: 12px 16px !important;
+
+  span {
+    animation: bounce 1s infinite;
+    font-size: 18px;
+    line-height: 1;
+
+    &:nth-child(2) { animation-delay: 0.2s; }
+    &:nth-child(3) { animation-delay: 0.4s; }
+  }
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); opacity: 0.4; }
+  50% { transform: translateY(-4px); opacity: 1; }
+}

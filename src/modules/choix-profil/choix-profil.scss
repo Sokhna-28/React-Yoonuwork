@@ -1,0 +1,164 @@
+// =============================================
+// YoonuWork - Choix Profil Styles
+// =============================================
+
+.choix-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 100vh;
+  width: 100%;
+  background-color: #ffffff;
+  padding: 0 0 40px 0;
+  box-sizing: border-box;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 9999;
+}
+
+// --- Header ---
+.choix-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  background-color: #1b2b6b;
+  padding: 16px 32px;
+
+  .choix-logo-icon {
+    width: 40px;
+    height: 40px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .choix-app-name {
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+  }
+}
+
+// --- Cartes ---
+.choix-cartes {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  padding: 32px 24px 0;
+  box-sizing: border-box;
+}
+
+.choix-carte {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: #f7f8fc;
+  border: 2px solid #e0e4ef;
+  border-radius: 12px;
+  padding: 16px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+
+  &:hover {
+    border-color: #1b2b6b;
+    background: #eef0f8;
+  }
+
+  &.active {
+    border-color: #1b2b6b;
+    background: #eef1fb;
+  }
+
+  .choix-carte-icone {
+    width: 52px;
+    height: 52px;
+    background: #fff8ee;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .choix-carte-texte {
+    flex: 1;
+
+    .choix-carte-titre {
+      color: #1b2b6b;
+      font-size: 14px;
+      font-weight: 700;
+      margin: 0 0 4px 0;
+    }
+
+    .choix-carte-description {
+      color: #666;
+      font-size: 12px;
+      margin: 0;
+      line-height: 1.4;
+    }
+  }
+
+  .choix-carte-radio {
+    flex-shrink: 0;
+
+    .choix-radio-cercle {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      border: 2px solid #c0c0c0;
+      background: white;
+      transition: all 0.2s ease;
+
+      &.selected {
+        border-color: #1b2b6b;
+        background: #1b2b6b;
+        box-shadow: inset 0 0 0 3px white;
+      }
+    }
+  }
+}
+
+// --- Bouton ---
+.choix-btn {
+  width: calc(100% - 48px);
+  max-width: 400px;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  transition: all 0.2s ease;
+  margin-top: 8px;
+
+  &.disabled {
+    background-color: #c8cdd8;
+    color: #ffffff;
+    cursor: not-allowed;
+  }
+
+  &.active {
+    background-color: #1b2b6b;
+    color: white;
+
+    &:hover {
+      background-color: #142057;
+    }
+
+    &:active {
+      transform: scale(0.98);
+    }
+  }
+}
